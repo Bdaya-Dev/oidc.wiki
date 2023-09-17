@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [oidc](./oidc)
-    * [getting started](./oidc~getting started)
+    * [getting started](./oidc~getting-started)
     * [usage](./oidc~usage)
   * [oidc_core](./oidc_core)
   * [oidc_default_store](./oidc_default_store)
