@@ -104,7 +104,7 @@ just do `flutter run` from your terminal (not IDE) once, and it will ask you to 
 ### AppAuth setup
 Append the following to your `ios/Info.plist` file
 
-```plist
+```xml
 <key>CFBundleURLTypes</key>
 <array>
     <dict>
@@ -124,7 +124,7 @@ replace `com.my.app` with your application id
 [Source](https://pub.dev/packages/flutter_secure_storage#configure-macos-version)
 
 You need to add Keychain Sharing as capability to your macOS runner. To achieve this, please add the following in both your `macos/Runner/DebugProfile.entitlements` and `macos/Runner/Release.entitlements` (you need to change both files).
-```plist
+```xml
 <key>keychain-access-groups</key>
 <array/>
 ```
